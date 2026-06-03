@@ -13,4 +13,5 @@
 - handle this port issue on backend, proxy will fail in production
 - handle cors on backend side
 - once application is healthy running state, go for docker 
-- 
+- write docker-compose file 
+- run compose file `docker compose up` & `docker compose down`
